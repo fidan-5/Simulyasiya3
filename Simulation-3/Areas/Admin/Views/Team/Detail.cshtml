@@ -1,0 +1,10 @@
+﻿@using Simulation_3.Models
+@model Team
+<div class="card" style="width: 18rem;">
+    <img src="~/assets/img/team/@Model.ImageUrl" class="card-img-top" alt="...">
+    <div class="card-body">
+        <h5 class="card-title">@Model.Name</h5>
+        <p class="card-text">Job:@Model.Job</p>
+        <a asp-action="index" class="btn btn-primary">Back</a>
+    </div>
+</div>
